@@ -3,3 +3,12 @@ __pycache__/
 *.pyc
 .venv/
 index/
+
+.venv-1/
+practice_input.jsonl
+practice_predictions.jsonl
+data/knowledge_index.json
+
+my_tickets.jsonl
+predictions.jsonl
+test_*.jsonl
